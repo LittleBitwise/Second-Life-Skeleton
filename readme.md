@@ -6,7 +6,6 @@ To export Collada (dae): Use Blender 4.5 with the `sl+open sim rigged` preset, a
 To export GLTF (glb): The default export settings will work. When using "Limit to selected objects", the armature must be selected as well.
 
 # Import to Blender
-- The `dae` file can be imported using default settings.
 - The `blend` file can be opened directly, or
   - `File > Append...` and import `Collection / SL Default Skeleton` from the file.
   - Appending will add the skeleton to your scene without changing your Blender layout!
